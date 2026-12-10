@@ -1,0 +1,9 @@
+{
+  "name": "Ludo Nusantara 5 Pemain",
+  "short_name": "Ludo 5P",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "description": "Game Ludo 5 Pemain Online & Offline dengan Mode Normal dan Kuis Matematika"
+}

@@ -1,13 +1,22 @@
 {
-  "name": "ludo-math-online",
-  "version": "1.0.0",
-  "description": "Multiplayer Ludo Game with Math Quiz Module",
-  "main": "server.js",
+  "name": "ludo-5-pemain-workers",
+  "version": "2.0.0",
+  "description": "Multiplayer 5-Player Ludo Game (Normal & Math Quiz) on Cloudflare Workers + Static Assets + Durable Objects",
+  "main": "src/worker.ts",
   "scripts": {
-    "start": "node server.js"
+    "dev": "wrangler dev",
+    "start": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "types": "wrangler types",
+    "typecheck": "tsc --noEmit",
+    "start:legacy": "node server.js"
   },
   "dependencies": {
     "express": "^4.19.2",
     "socket.io": "^4.7.5"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "wrangler": "^4.172.1"
   }
 }
